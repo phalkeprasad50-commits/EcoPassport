@@ -4,5 +4,5 @@ public enum Role {
     ADMIN,
     MANUFACTURER,
     AUDITOR,
-    CONSUMER
+    User, CONSUMER
 }
